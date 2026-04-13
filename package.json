@@ -1,0 +1,30 @@
+{
+  "name": "crawler",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx ./src/index.ts",
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/jsdom": "^28.0.1",
+    "@types/node": "^25.5.0",
+    "@types/nodemailer": "^8.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "dotenv": "^17.4.2",
+    "jsdom": "^29.0.1",
+    "nodemailer": "^8.0.5",
+    "p-limit": "^7.3.0"
+  }
+}
