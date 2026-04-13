@@ -20,13 +20,14 @@ A concurrent web crawler and scraper built with TypeScript and Node.js. Given a 
 
 ### Graph Visualization
 
-![Graph Visualization](./screenshots/graph.jpeg)
+
+<img src="./screenshots/graph.jpeg" width="50%" />
+
 
 ### Sample Report
 
-![Sample Report](./screenshots/report.png)
 
-> 💡 To add screenshots: create a `screenshots/` folder in the project root and drop your images in there, then update the paths above.
+<img src="./screenshots/report.png" width="66%" />
 
 ---
 
